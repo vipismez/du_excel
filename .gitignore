@@ -1,0 +1,17 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environments
+.venv/
+.venv-1/
+
+# Build artifacts
+build/
+*.spec
+
+# Local archives
+*.zip
+
+# Optional packaged output
+# dist/
